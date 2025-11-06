@@ -1,0 +1,19 @@
+RSA vs AES Comparison
+
+RSA:
+- Type: Asymmetric encryption (uses public/private key pair)
+- Speed: Slow, computationally expensive
+- Use case: Secure key exchange, digital signatures
+- Strength: Based on integer factorization problem
+- Key size: 2048–4096 bits
+
+AES:
+- Type: Symmetric encryption (same key for encryption and decryption)
+- Speed: Very fast, efficient for large data
+- Use case: Data-at-rest or data-in-transit encryption
+- Strength: Based on substitution–permutation network
+- Key size: 128, 192, or 256 bits
+
+Performance Difference:
+- AES encrypts large files much faster than RSA.
+- RSA is mainly used to encrypt small data or share AES keys securely (hybrid encryption).
